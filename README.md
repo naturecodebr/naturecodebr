@@ -8,7 +8,7 @@
 
 **Engenharia de software · Inteligência artificial · Automação · SaaS**
 
-[![GitHub](https://img.shields.io/badge/GitHub-nocodenn--cell-0B1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/nocodenn-cell)
+[![GitHub](https://img.shields.io/badge/GitHub-naturecodebr-0B1220?style=for-the-badge&logo=github&logoColor=white)](https://github.com/naturecodebr)
 ![Localização](https://img.shields.io/badge/Recife-Brasil-0D9488?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Foco](https://img.shields.io/badge/Foco-Produtos%20digitais-0891B2?style=for-the-badge)
 
